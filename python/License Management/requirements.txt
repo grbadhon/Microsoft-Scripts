@@ -1,0 +1,30 @@
+# Web Framework
+fastapi>=0.103.1,<0.104.0
+uvicorn>=0.23.0,<0.24.0
+python-multipart>=0.0.6
+aiofiles>=23.2.1
+
+# Azure and Graph API
+azure-identity>=1.15.0
+azure-core>=1.29.5
+msgraph-sdk>=1.0.0
+msgraph-beta-sdk>=1.0.0
+kiota-authentication-azure>=1.0.0
+
+# Data Processing
+pandas>=2.1.1
+numpy>=1.24.0
+
+# Visualization
+plotly>=5.18.0
+dash>=2.14.0
+
+# Machine Learning
+scikit-learn>=1.3.1
+joblib>=1.3.2
+
+# Utilities
+python-dotenv>=1.0.0
+httpx[http2]>=0.25.0
+aiohttp>=3.8.0
+requests>=2.31.0

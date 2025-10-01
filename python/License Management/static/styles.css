@@ -1,0 +1,39 @@
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.card-header {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+
+#authStatus {
+    font-weight: bold;
+}
+
+#authCode {
+    font-size: 1.5em;
+    text-align: center;
+    font-weight: bold;
+}
+
+.data-table {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.data-table th {
+    background-color: #f8f9fa;
+    padding: 0.5rem;
+}
+
+.data-table td {
+    padding: 0.5rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.loading {
+    text-align: center;
+    padding: 2rem;
+    color: #6c757d;
+}
